@@ -1,0 +1,6 @@
+Input:
+Context: Python is a programming language created by Guido van Rossum.
+Question: Who created Python?
+
+Output:
+Guido van Rossum
